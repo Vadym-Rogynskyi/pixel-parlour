@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixel Parlour</title>
+<meta name="description" content="A small, friendly pixel art and animation studio with onion skin, mirror drawing and sprite sheet export.">
+<meta property="og:title" content="Pixel Parlour">
+<meta property="og:description" content="A small, friendly pixel art and animation studio with onion skin, mirror drawing and sprite sheet export.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/pixel-parlour/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/pixel-parlour/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFB3C7">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Pixel Parlour</h1><div class="r"><button id="un">Undo</button><button id="cl">Clear frame</button><button id="sh">Save sprite sheet</button></div></header><nav class="tl" id="tl" aria-label="Tools"></nav><main class="st"><canvas id="c" width="480" height="480" role="img" aria-label="Drawing"></canvas></main>
+<aside><canvas id="pv" width="16" height="16" role="img" aria-label="Animation preview"></canvas><label>Speed <input type="range" id="fps" min="1" max="16" value="6" style="width:100%;accent-color:#3a1d4d"></label><select id="ps" aria-label="Palette"></select><div class="p" id="p"></div><div class="r"><button id="mi" aria-pressed="false">Mirror</button><button id="on" aria-pressed="true">Onion skin</button></div><div class="r" id="mv"></div><div class="r" id="ex"></div></aside><footer id="f" aria-label="Frames"></footer>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
